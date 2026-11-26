@@ -368,7 +368,7 @@ alias, on the same value. There is no deprecation notice — the aliases are sup
 
 <!-- hooks:start -->
 
-_90 hooks, generated from the source by `npm run docs:hooks`. Do not edit by hand._
+_88 hooks, generated from the source by `npm run docs:hooks`. Do not edit by hand._
 
 | Hook | Kind | 5.x name | Declared in |
 |---|---|---|---|
@@ -422,8 +422,6 @@ _90 hooks, generated from the source by `npm run docs:hooks`. Do not edit by han
 | `WC_Custom_Installments/Integrations/Catalog` | filter | — | `admin/src/Integrations/Catalog.php` |
 | `WC_Custom_Installments/Integrations/Mark` | filter | — | `admin/src/Integrations/Catalog.php` |
 | `WC_Custom_Installments/Integrations/Theme_Rules` | filter | — | `admin/src/Integrations/Theme_Compatibility.php` |
-| `WC_Custom_Installments/MDS_Config` | filter | — | `admin/src/Distribution/MDS_Integration.php` |
-| `WC_Custom_Installments/MDS/Enabled` | filter | — | `admin/src/Distribution/MDS_Integration.php` |
 | `WC_Custom_Installments/Migrate/Completed` | action | — | `admin/src/Core/Migrator.php` |
 | `WC_Custom_Installments/Migrate/Settings` | filter | — | `admin/src/Core/Migrator.php` |
 | `WC_Custom_Installments/Onboarding/Allowed_Keys` | filter | — | `admin/src/Admin/Onboarding/Registry.php` |

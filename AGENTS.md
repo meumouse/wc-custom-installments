@@ -95,7 +95,6 @@ admin/src/
   Campaigns/                 Post_Type, Rules, Repository (and its index), Resolver, Scheduler
   Compatibility/             Hook_Aliases and the 5.x bridges
   Core/                      Init, Features, Functions, Scripts, Helpers, Logger, Migrator, Onboarding
-  Distribution/              MDS_Integration — the update channel, temporary (§6)
   Engine/                    Calculate_Installments, Calculate_Values, Product_Config
   Frontend/                  Render_Elements, Components, Styles, Shortcodes, Element_Registry, Templates
   Integrations/              Themes, Elementor, pricing plugins
@@ -223,53 +222,37 @@ else:
 
 - **No code executed from a remote server.** Nothing is ever fetched and run. This one has no
   exception and never will.
-- **Nothing contacts an external server before a person asks**, with the single exception of the
-  update check below. The only other outbound request in the free plugin is the trial form, which
-  fires when someone fills it in and presses the button — not on activation, not on page load, and
-  not at all if the step is skipped. It shows the exact request body before sending.
+- **Nothing contacts an external server before a person asks.** The only outbound request in the
+  free plugin is the trial form, which fires when someone fills it in and presses the button — not
+  on activation, not on page load, and not at all if the step is skipped. It shows the exact request
+  body before sending.
 - **Every external service declared in `readme.txt`.**
 - **No minified asset without its source**: `app/src` ships alongside `app/dist`.
 - GPLv2 or later.
 
-### The update channel is temporary
+### There is no update channel of our own
 
-The plugin is not on WordPress.org yet. Its header declares
-`Update URI: cloud.meumouse.com`, which stops WordPress asking the directory about it — so until
-the listing exists, nothing can update a store, and the 5.x installed base is being migrated onto
-this plugin. `Distribution\MDS_Integration` answers that header with the MDS SDK until the listing
-does.
+6.2.0 took one out, for the submission. Until then the plugin carried its own: an
+`Update URI: cloud.meumouse.com` header, which stops WordPress asking the directory about the
+plugin, answered by `Distribution\MDS_Integration` through the MDS SDK, plus a
+"Verificar atualizações" link on the plugin row and a `/updates/self-check` REST route behind it. It
+existed only because the listing did not, and because the 5.x installed base had to be migrated onto
+this plugin somehow. The directory serves the updates now, and WordPress does the checking.
 
-It is a distribution channel, not a licence. The SDK runs its `updates_only` preset: the licence
-module is inert, no key is read or written, no heartbeat is scheduled, and the update check goes out
-without a `license_key`. The plugin is free and stays free; MDS serves it as `distribution: free`.
-Both credentials ship empty, and empty keeps the channel shut, so a build makes no request at all
-until the product is published.
+**Nothing may follow it back in.** No `Update URI`, no updater, no bundled SDK, no second place that
+asks an outside server about a release — a hosted plugin that updates itself from elsewhere is
+refused. The SDK's licensing, rollback and admin surfaces belong to the Pro add-on, and nothing here
+may check a licence: §3 is still the only gate.
 
-`Distribution\Update_Check` adds "Verificar atualizações" to the plugin's row, because WordPress
-only looks twice a day and a store owner who knows a release exists should not have to wait. It is
-the same shape as the add-on's: a row-meta link whose `href` is an admin-post handler for the
-no-JavaScript path, which `assets/admin/update-check.js` upgrades into a REST call that answers in
-the row. The route is `/updates/self-check`, **not** `/updates/check` — the add-on already owns that
-path in this plugin's own REST namespace, and two registrations of one path leave whichever plugin
-booted last answering both buttons.
-
-**Nothing else may follow it in.** The SDK's licensing, rollback and admin surfaces stay in the Pro
-add-on; nothing here may check a licence (§3 is still the only gate), and no second update
-mechanism may be added. On submission day, take the whole channel out:
-
-- [ ] delete `admin/src/Distribution/` and `tests/distribution-test.php`
-- [ ] delete `admin/src/Rest/Update_Check.php` and `assets/admin/update-check.js`, which serve the
-      "Verificar atualizações" row link — the directory offers its own check
-- [ ] remove the SDK loader `require_once`, the `mds_sdk_loaded` registration and the
-      `shutdown()` call from `wc-custom-installments.php`
-- [ ] remove `WC_CUSTOM_INSTALLMENTS_MDS_API_KEY` and `..._MDS_PUBLIC_KEY` from
-      `Core\Init::setup_constants()`, and their stubs from `tests/bootstrap.php`
-- [ ] drop `meumouse/mds-php-sdk` and `ext-sodium` from `admin/composer.json`, then
-      `composer update --lock`
-- [ ] return `Compatibility\Dependency_Api` to priority 10 answering on its own, dropping the merge
-      it does for the SDK's narrower payload
-- [ ] remove the `Update URI` header, so the directory serves the updates
-- [ ] remove the update-check paragraph from `readme.txt`
+One piece outlived the channel, and it is easy to get wrong. The Pro add-on declares
+`Requires Plugins: wc-custom-installments`, so WordPress asks api.wordpress.org about this plugin on
+every load of plugins.php and plugin-install.php, and core does not cache a failed lookup.
+`Compatibility\Dependency_Api` answers that — on `plugins_api_result`, **not** `plugins_api`.
+`plugins_api` runs *before* the request, so answering there would keep the directory from ever being
+asked and the dependency card would silently lose the listing's own icon, banners, ratings and
+install count, with nothing to point at. The class steps in only when the lookup errored, which is
+the window between approval and the slug being indexed. `tests/dependency-api-test.php` pins both
+halves of that.
 
 ---
 
@@ -431,6 +414,8 @@ php tests/onboarding-test.php
 php tests/headless-test.php
 php tests/campaigns-test.php
 php tests/settings-schema-test.php
+php tests/integrations-test.php
+php tests/dependency-api-test.php
 ```
 
 Write the expected values **by hand**. The engine harness exists because a rounding change throws no

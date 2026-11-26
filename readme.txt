@@ -2,9 +2,9 @@
 Contributors: meumouse
 Tags: woocommerce, parcelamento, desconto, pix, formas de pagamento
 Requires at least: 6.5
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 6.1.1
+Stable tag: 6.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,9 +57,7 @@ Os ícones da loja usam o Font Awesome Free 6.7.2, da Fonticons, Inc. (https://f
 
 == External services ==
 
-Enquanto este plugin não estiver listado no WordPress.org, as atualizações são entregues pelo serviço de distribuição da MeuMouse em https://cloud.meumouse.com. O plugin continua gratuito: não há licença, chave nem verificação de compra nessa consulta.
-
-A consulta acontece junto com a verificação de atualizações que o próprio WordPress já agenda, no máximo uma vez a cada 12 horas, e nunca em uma visita da loja. Nela são enviados o endereço do site, o domínio, o tipo de ambiente (produção, homologação ou desenvolvimento), as versões do WordPress, do PHP e do plugin instalado. Nenhum dado pessoal, de cliente ou de pedido é enviado, e a resposta é assinada e verificada antes de ser usada. Para desligar a verificação, adicione ao `wp-config.php`: `define( 'MDS_WC_CUSTOM_INSTALLMENTS_FEATURE_UPDATES', false );`
+Este plugin faz uma única requisição externa, e só quando você pede.
 
 O assistente de configuração oferece um teste grátis do complemento Pro. Se — e somente se — você preencher esse formulário e enviá-lo, seu nome, e-mail e telefone são enviados ao serviço de licenças da MeuMouse em https://cloud.meumouse.com para emitir a chave de teste, que depois é enviada para o seu e-mail. Nada é enviado antes de você enviar o formulário, e pular a etapa não envia nada.
 Termos: https://meumouse.com/termos-condicionais/ — Privacidade: https://meumouse.com/politica-de-privacidade/
@@ -84,7 +82,22 @@ Sim. O parcelamento é calculado a partir do preço da variação selecionada.
 
 Sim. Em um site configurado em inglês, o plugin aparece como "Custom Installments for WooCommerce", com todos os textos em inglês.
 
+== Screenshots ==
+
+1. O parcelamento e o preço com desconto para pagamento à vista, abaixo do preço do produto.
+2. A tabela completa de parcelas, exibida em um popup na página do produto.
+3. As formas de pagamento e as bandeiras de cartão que a loja aceita.
+4. A tela de configurações, com o parcelamento e os descontos.
+5. O painel de design de cada elemento, com pré-visualização.
+6. O assistente de configuração, que abre na ativação do plugin.
+
 == Changelog ==
+
+= 6.2.0 =
+
+* O plugin passa a ser distribuído e atualizado pelo WordPress.org. As atualizações chegam pelo painel, como em qualquer outro plugin do diretório.
+* O link "Verificar atualizações" sai da linha do plugin, em Plugins: quem procura atualizações agora é o próprio WordPress.
+* O serviço de distribuição da MeuMouse não é mais consultado. A única requisição externa que resta é o formulário de teste do complemento Pro, e somente quando você o envia.
 
 = 6.1.1 =
 
@@ -106,6 +119,10 @@ Sim. Em um site configurado em inglês, o plugin aparece como "Custom Installmen
 * Estilos próprios para o preço com desconto, pré-visualização dos ícones no painel de design e as unidades REM, EM, Pixel e % em todas as medidas.
 
 == Upgrade Notice ==
+
+= 6.2.0 =
+As atualizações passam a vir do WordPress.org. Suas configurações não mudam e nada precisa ser
+reconfigurado.
 
 = 6.0.0 =
 Substitui o plugin anterior "Parcelas Customizadas para WooCommerce". Suas configurações são importadas

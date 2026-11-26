@@ -211,9 +211,9 @@ check( 'each card has its slug', array(
 ), array_column( $cards, 'slug' ) );
 check( 'and the mark it shows, as a URL and not a path the browser builds', array(
 	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/elementor.svg',
-	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/rank-math.svg',
+	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/rank-math.png',
 	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/tiered-pricing-table.png',
-	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/dynamic-pricing-discounts.webp',
+	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/pricepep.png',
 	'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/role-based-pricing.png',
 ), array_column( $cards, 'mark' ) );
 check( 'each card names the switch it carries', array(
@@ -259,7 +259,7 @@ add_filter( 'WC_Custom_Installments/Integrations/Mark', function( $mark, $id, $f
 	return 'rank_math' === $id ? 'https://cdn.example.test/marks/' . $file : $mark;
 }, 10, 3 );
 
-check( 'can be replaced by code', 'https://cdn.example.test/marks/rank-math.svg', integration('rank_math')['mark'] ?? '' );
+check( 'can be replaced by code', 'https://cdn.example.test/marks/rank-math.png', integration('rank_math')['mark'] ?? '' );
 check( 'leaving every other one where it was', 'https://example.test/wp-content/plugins/wc-custom-installments/assets/integrations/elementor.svg', integration('elementor')['mark'] ?? '' );
 
 $GLOBALS['wp_test_filters']['WC_Custom_Installments/Integrations/Mark'] = array();

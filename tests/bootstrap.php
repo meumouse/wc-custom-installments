@@ -35,11 +35,6 @@ define( 'WC_CUSTOM_INSTALLMENTS_PRO_PRODUCT_ID', '' );
 define( 'WC_CUSTOM_INSTALLMENTS_FILE', dirname( __DIR__ ) . '/wc-custom-installments.php' );
 define( 'WC_CUSTOM_INSTALLMENTS_BASENAME', 'wc-custom-installments/wc-custom-installments.php' );
 
-// Also empty on purpose: this is the state every shipped build is in, with the
-// update channel shut and no request ever made.
-define( 'WC_CUSTOM_INSTALLMENTS_MDS_API_KEY', '' );
-define( 'WC_CUSTOM_INSTALLMENTS_MDS_PUBLIC_KEY', '' );
-
 $GLOBALS['wp_test_options'] = array();
 $GLOBALS['wp_test_filters'] = array();
 

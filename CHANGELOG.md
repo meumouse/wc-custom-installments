@@ -5,6 +5,17 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.2.0] - 2026-11-26
+
+### Changed
+
+- The plugin is distributed and updated by WordPress.org. Updates arrive through the dashboard like any other plugin from the directory, and nothing in the plugin asks an outside server about them.
+- The dependency lookup that the Pro add-on's `Requires Plugins` header triggers answers on `plugins_api_result` rather than `plugins_api`. The directory is asked first, so the dependency card and the details modal carry the listing's own icon, banners, ratings and install count; the plugin's header only stands in while the slug is not indexed yet, which is also what stops the uncached 404 from going out on every load of plugins.php.
+
+### Removed
+
+- The MeuMouse distribution channel that carried the plugin's own updates until the WordPress.org listing existed: the `Update URI` header, the bundled MDS SDK, and the "Verificar atualizações" link on the plugin row. Updates and the update check are the directory's and WordPress's job now. The only outbound request left in the plugin is the Pro trial form, and only when it is submitted.
+
 ## [6.1.1] - 2026-11-13
 
 ### Fixed

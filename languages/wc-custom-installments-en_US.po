@@ -215,10 +215,6 @@ msgstr "Cash price $87.30 with Pix"
 msgid "Abrir a configuração"
 msgstr "Open the setup"
 
-#: admin/src/Distribution/Update_Check.php:271
-msgid "Abrir a página do plugin"
-msgstr "Open the plugin page"
-
 #: app/src/components/fields/ElementDesignField.vue:570
 msgid "Acessar o Font Awesome"
 msgstr "Browse Font Awesome"
@@ -377,14 +373,6 @@ msgstr "Button corner radius"
 msgid "As alterações feitas nesta campanha serão perdidas."
 msgstr "The changes made to this campaign will be lost."
 
-#: admin/src/Distribution/Update_Check.php:268
-msgid ""
-"As atualizações automáticas não estão disponíveis neste site. Baixe a "
-"versão mais recente na sua conta."
-msgstr ""
-"Automatic updates are not available on this site. Download the latest "
-"version from your account."
-
 #: admin/src/Rest/Abstract_Campaign_Route.php:44
 msgid ""
 "As campanhas fazem parte do Parcelas Customizadas Pro. Ative sua licença "
@@ -515,19 +503,9 @@ msgstr ""
 msgid "Ativo"
 msgstr "Active"
 
-#: admin/src/Distribution/Update_Check.php:253
-#. translators: %s: version number
-msgid "Atualizar agora"
-msgstr "Update now"
-
 #: admin/src/Admin/Settings/Registry.php:332
 msgid "Atualizar o preço com a quantidade"
 msgstr "Update the price with the quantity"
-
-#: admin/src/Distribution/Update_Check.php:253
-#. translators: %s: version number
-msgid "Atualizar para a versão %s"
-msgstr "Update to version %s"
 
 #: admin/src/Admin/Settings/Registry.php:517
 msgid ""
@@ -1695,10 +1673,6 @@ msgstr "Large"
 msgid "Grupo de preços dentro dos widgets"
 msgstr "Price group inside widgets"
 
-#: admin/src/Distribution/Update_Check.php:249
-msgid "Há uma nova versão do Parcelas Customizadas para WooCommerce disponível."
-msgstr "A new version of Custom Installments for WooCommerce is available."
-
 #: admin/src/Admin/Settings/Registry.php:1065
 msgid "Headless"
 msgstr "Headless"
@@ -2189,12 +2163,6 @@ msgstr "Could not save the settings."
 msgid "Não foi possível salvar. Tente novamente."
 msgstr "That did not save. Please try again."
 
-#: admin/src/Distribution/Update_Check.php:279
-msgid ""
-"Não foi possível verificar as atualizações agora. Tente novamente em "
-"instantes."
-msgstr "Could not check for updates right now. Please try again shortly."
-
 #: app/src/pages/onboarding/components/TrialForm.vue:67
 msgid "Não funcionou. Tente novamente."
 msgstr "That did not work. Please try again."
@@ -2342,11 +2310,7 @@ msgstr ""
 "The Custom Installments for WooCommerce admin bundle is missing. Run \"npm "
 "run build\" in the app directory."
 
-#: admin/src/Distribution/Update_Check.php:261
-msgid "O Parcelas Customizadas para WooCommerce já está na versão mais recente."
-msgstr "Custom Installments for WooCommerce is already up to date."
-
-#: admin/src/Core/Init.php:435
+#: admin/src/Core/Init.php:428
 #. translators: %s: required WooCommerce version
 msgid ""
 "O Parcelas Customizadas para WooCommerce requer o WooCommerce %s ou "
@@ -2355,7 +2319,7 @@ msgstr ""
 "Custom Installments for WooCommerce requires WooCommerce %s or higher to be "
 "installed and active."
 
-#: admin/src/Core/Init.php:414
+#: admin/src/Core/Init.php:407
 #. translators: 1: required PHP version, 2: current PHP version
 msgid ""
 "O Parcelas Customizadas para WooCommerce requer PHP %1$s ou superior. Este "
@@ -3665,14 +3629,6 @@ msgstr "View the plugin"
 msgid "Ver sua loja"
 msgstr "View your shop"
 
-#: admin/src/Distribution/Update_Check.php:103
-msgid "Verificando atualizações…"
-msgstr "Checking for updates…"
-
-#: admin/src/Distribution/Update_Check.php:105
-msgid "Verificar atualizações"
-msgstr "Check for updates"
-
 #: app/src/pages/settings/SettingsPage.vue:233
 msgid "Versão %s"
 msgstr "Version %s"
@@ -3692,10 +3648,6 @@ msgstr "WooCommerce version"
 #: admin/src/Rest/Settings_Bootstrap.php:106
 msgid "Versão do WordPress"
 msgstr "WordPress version"
-
-#: admin/src/Distribution/Update_Check.php:154
-msgid "Você não tem permissão para atualizar plugins."
-msgstr "You do not have permission to update plugins."
 
 #: admin/src/Compatibility/Conflict_Guard.php:143
 #: admin/src/Core/Onboarding.php:180
