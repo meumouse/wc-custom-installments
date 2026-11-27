@@ -62,7 +62,14 @@ $wcci_group_classes = Hook_Aliases::apply_filters( 'WC_Custom_Installments/Price
 
 ?>
 
-<p id="woo-custom-installments-product-price" class="woo-custom-installments-price-container <?php echo esc_attr( $wcci_group_classes ); ?> <?php echo esc_attr( apply_filters( 'woocommerce_product_price_class', 'price' ) ); ?>">
+<?php
+// `woocommerce_product_price_class` is WooCommerce's own filter, applied here
+// for the same reason its own price template applies it: a theme that changes
+// the price class expects this markup to carry it too.
+// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
+$wcci_price_class = apply_filters( 'woocommerce_product_price_class', 'price' );
+?>
+<p id="woo-custom-installments-product-price" class="woo-custom-installments-price-container <?php echo esc_attr( $wcci_group_classes ); ?> <?php echo esc_attr( $wcci_price_class ); ?>">
 	<?php echo $product->get_price_html(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- WooCommerce builds and escapes this. ?>
 </p>
 

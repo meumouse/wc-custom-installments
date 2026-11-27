@@ -96,7 +96,11 @@ class Init {
 		// before anything could call them - which is any time from now on.
 		require_once WC_CUSTOM_INSTALLMENTS_SRC . 'Core/Functions.php';
 
-		add_action( 'init', array( $this, 'load_text_domain' ) );
+		// No load_plugin_textdomain(): since WordPress 4.6 the catalogue is
+		// loaded the first time a string is translated, from `Domain Path` in
+		// the header, and calling it ourselves is the "discouraged function"
+		// the review reports. The bundled en_US and pt_BR catalogues in
+		// languages/ are found the same way a language pack is.
 		add_action( 'before_woocommerce_init', array( $this, 'declare_woocommerce_compatibility' ) );
 		add_action( 'plugins_loaded', array( $this, 'maybe_boot' ), 20 );
 
@@ -153,17 +157,6 @@ class Init {
 				define( $key, $value );
 			}
 		}
-	}
-
-
-	/**
-	 * Load the plugin text domain.
-	 *
-	 * @since 6.0.0
-	 * @return void
-	 */
-	public function load_text_domain() {
-		load_plugin_textdomain( 'wc-custom-installments', false, dirname( WC_CUSTOM_INSTALLMENTS_BASENAME ) . '/languages/' );
 	}
 
 
