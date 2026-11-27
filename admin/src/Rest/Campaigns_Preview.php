@@ -150,12 +150,13 @@ class Campaigns_Preview extends Abstract_Campaign_Route {
 		$mine = Rules::compile( $id, '', $rules );
 		$conflicts = array();
 
+		// See Campaigns\Repository::all(): get_posts() suppresses filters by
+		// default, so the argument only has to be left out.
 		$posts = get_posts( array(
 			'post_type' => Post_Type::NAME,
 			'post_status' => 'publish',
 			'numberposts' => -1,
 			'exclude' => $id ? array( $id ) : array(),
-			'suppress_filters' => true,
 		) );
 
 		foreach ( $posts as $post ) {

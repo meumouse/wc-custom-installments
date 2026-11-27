@@ -98,7 +98,7 @@ $args = (object) array( 'slug' => 'wc-custom-installments' );
 // the banners, the ratings and the download link, and this class knows none of
 // them. Standing in for a working answer would be a regression nobody notices.
 $from_directory = (object) array(
-	'name' => 'Parcelas Customizadas para WooCommerce',
+	'name' => 'Custom Installments for WooCommerce',
 	'slug' => 'wc-custom-installments',
 	'version' => '6.2.0',
 	'num_ratings' => 42,
@@ -121,7 +121,10 @@ $alone = $dependency_api->answer_own_slug( $not_found, 'plugin_information', $ar
 // for no reason anyone could act on.
 $header_version = get_file_data( WC_CUSTOM_INSTALLMENTS_FILE, array( 'version' => 'Version' ), 'plugin' )['version'];
 
-check( 'it answers from the plugin header', 'Parcelas Customizadas para WooCommerce', $alone->name );
+// The header is authored in English, which is what the directory reads; a
+// Brazilian store gets the Portuguese name from the pt_BR catalogue, which the
+// harness does not load.
+check( 'it answers from the plugin header', 'Custom Installments for WooCommerce', $alone->name );
 check( 'with the running version', $header_version, $alone->version );
 check( 'under this plugin\'s slug', 'wc-custom-installments', $alone->slug );
 check( 'crediting the author', true, str_contains( (string) $alone->author, 'MeuMouse.com' ) );

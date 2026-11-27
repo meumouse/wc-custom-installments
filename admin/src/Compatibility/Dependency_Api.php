@@ -106,8 +106,11 @@ class Dependency_Api {
 		// without markup, which would append the author to the description.
 		$plugin = get_plugin_data( WC_CUSTOM_INSTALLMENTS_FILE, false, true );
 
-		// "Tested up to" is not among the headers get_plugin_data() returns.
-		$headers = get_file_data( WC_CUSTOM_INSTALLMENTS_FILE, array( 'tested' => 'Tested up to' ), 'plugin' );
+		// "Tested up to" belongs to readme.txt and nowhere else - declaring it
+		// in the plugin header as well is refused by the review, because the
+		// two then drift apart on a later release. The directory reads it from
+		// the readme, so this does too.
+		$readme = get_file_data( dirname( WC_CUSTOM_INSTALLMENTS_FILE ) . '/readme.txt', array( 'tested' => 'Tested up to' ) );
 
 		$icon = WC_CUSTOM_INSTALLMENTS_ASSETS . 'brand/logo.svg';
 
@@ -126,7 +129,7 @@ class Dependency_Api {
 			'author'            => $author,
 			'requires'          => $plugin['RequiresWP'],
 			'requires_php'      => $plugin['RequiresPHP'],
-			'tested'            => $headers['tested'],
+			'tested'            => $readme['tested'],
 			'homepage'          => $plugin['PluginURI'],
 			'short_description' => $plugin['Description'],
 			'sections'          => array( 'description' => wpautop( $plugin['Description'] ) ),

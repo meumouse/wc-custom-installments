@@ -1,0 +1,59 @@
+# Plugin Check exclusions, applied with --use-pcpignore (WP-CLI) or the
+# ".pcpignore" checkbox on the Plugin Check screen.
+#
+# Plugin Check runs against the working directory, which carries the whole
+# repository. The reviewers run it against the ZIP, which carries only what
+# `stageFiles()` in scripts/build.mjs copies. Everything listed here is a file
+# the ZIP never contains, so a finding in it is noise that hides the findings
+# that matter.
+#
+# This is not a way to silence a real finding. Nothing under admin/src/, app/,
+# assets/, languages/ or templates/ belongs in this file, nor does readme.txt,
+# LICENSE, README.md, CHANGELOG.md or wc-custom-installments.php.
+#
+# Entries are anchored to the plugin root; a trailing slash means a directory.
+# `.git`, `vendor` and `node_modules` are excluded by default at any depth, so
+# admin/vendor/ and app/node_modules/ need no entry.
+#
+# @since 6.2.0
+
+# The standalone harnesses and their stubs. ~90 stubs of WordPress core
+# functions live in tests/bootstrap.php, deliberately unprefixed because they
+# stand in for core's own: every prefix, escaping and nonce sniff fires on them.
+tests/
+
+# The extension example, which documents the API for other developers. It uses
+# its own `wcci-example` text domain on purpose, which reads as a mismatch.
+examples/
+
+# Build, release and documentation tooling.
+scripts/
+docs/
+
+# Local History, the editor's own snapshots of edited files. Not in Git either.
+.history/
+
+# Where the build stages the package and writes the ZIP.
+release/
+
+# Fixtures and harnesses that render the built bundles with no WordPress.
+preview.html
+preview-*.html
+preview-*.json
+
+# Repository and environment metadata.
+.env
+.env.example
+.gitattributes
+.gitignore
+.wordpress-org/
+.claude/
+
+# Contributor documentation. README.md and CHANGELOG.md do ship and stay.
+AGENTS.md
+DEVELOPERS.md
+
+# The root Node manifest, which drives the build. The one the package carries is
+# app/package.json, and it stays.
+package.json
+package-lock.json

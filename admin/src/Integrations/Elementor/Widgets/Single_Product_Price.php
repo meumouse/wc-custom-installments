@@ -87,12 +87,12 @@ class Single_Product_Price extends Abstract_Widget {
 		// argument, as WooCommerce's own does, and in the editor that global
 		// is empty.
 		$previous = $GLOBALS['product'] ?? null;
-		$GLOBALS['product'] = $product; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- Restored right below.
+		$GLOBALS['product'] = $product; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited, WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- WooCommerce's own global, restored right below.
 
 		wc_get_template( 'single-product/price.php', array(
 			'product' => $product,
 		) );
 
-		$GLOBALS['product'] = $previous; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- Restoring the value saved above.
+		$GLOBALS['product'] = $previous; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited, WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- WooCommerce's own global, restoring the value saved above.
 	}
 }

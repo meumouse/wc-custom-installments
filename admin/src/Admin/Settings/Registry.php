@@ -843,7 +843,11 @@ class Registry {
 						self::text(
 							'text_economy_pix_badge',
 							__( 'Selo de economia no Pix', 'wc-custom-installments' ),
-							__( 'Use %s onde o valor economizado deve aparecer.', 'wc-custom-installments' ),
+							sprintf(
+								/* translators: %s is the literal placeholder the store types into the field, "%s" itself. */
+								__( 'Use %s onde o valor economizado deve aparecer.', 'wc-custom-installments' ),
+								'%s'
+							),
 							array( 'feature' => 'pix_economy_badge' )
 						),
 						self::text( 'text_before_discount_ticket', __( 'Antes do preço no boleto', 'wc-custom-installments' ), '', array( 'feature' => 'ticket_discount' ) ),
@@ -851,7 +855,12 @@ class Registry {
 						self::text(
 							'text_discount_per_quantity_message',
 							__( 'Mensagem de desconto por quantidade', 'wc-custom-installments' ),
-							__( 'Use %d para a quantidade e %s para o desconto.', 'wc-custom-installments' ),
+							sprintf(
+								/* translators: %1$s and %2$s are the literal placeholders the store types into the field, "%1$d" and "%2$s" themselves. */
+								__( 'Use %1$s para a quantidade e %2$s para o desconto.', 'wc-custom-installments' ),
+								'%1$d',
+								'%2$s'
+							),
 							array( 'feature' => 'quantity_discounts' )
 						),
 					),

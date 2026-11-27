@@ -1,6 +1,6 @@
-=== Parcelas Customizadas para WooCommerce ===
+=== Custom Installments for WooCommerce ===
 Contributors: meumouse
-Tags: woocommerce, parcelamento, desconto, pix, formas de pagamento
+Tags: woocommerce, installments, parcelamento, pix, discount
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
@@ -8,123 +8,129 @@ Stable tag: 6.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Exiba parcelamentos, descontos para pagamento à vista e as formas de pagamento aceitas nos produtos da sua loja WooCommerce.
+Show installment plans, upfront-payment discounts and the payment methods you accept on your WooCommerce products.
 
 == Description ==
 
-O Parcelas Customizadas para WooCommerce responde à pergunta que todo cliente faz antes de comprar: *quanto fica por mês, e quanto eu economizo pagando à vista?*
+Custom Installments for WooCommerce answers the question every shopper asks before buying: how much is it per month, and what do I save by paying it all at once?
 
-Ele exibe o parcelamento abaixo do preço do produto, na listagem da loja e na página do produto, usando a taxa de juros que a sua adquirente realmente cobra. Mostra o preço com desconto para pagamento à vista, leva esse desconto até o carrinho e a finalização da compra, e exibe as bandeiras de cartão e as formas de pagamento que você aceita.
+It renders the instalment plan under the product price, on the shop loop and on the product page, using the interest rate your payment processor actually charges. It shows the discounted price for paying upfront, carries that discount through to the cart and the checkout, and displays the card brands and payment methods your store accepts.
 
-= Parcelamento =
+Built for Brazilian stores, where a price is quoted in monthly instalments and a Pix or bank-slip discount is what closes the sale. On a Portuguese site the plugin reads as "Parcelas Customizadas para WooCommerce", with every text in Brazilian Portuguese.
 
-* Máximo de parcelas, parcelas sem juros e valor mínimo da parcela
-* Uma taxa de juros mensal aplicada além das parcelas sem juros
-* A melhor parcela exibida abaixo do preço, com ou sem juros, ou as duas
-* A tabela completa de parcelas em um popup, em uma sanfona ou na página
-* Preço com desconto exibido nos totais do carrinho
+= Installments =
 
-= Descontos =
+* Maximum number of instalments, interest-free instalments and a minimum instalment value
+* A monthly interest rate applied beyond the interest-free instalments
+* The best instalment shown under the price, with or without interest, or both
+* The full instalment table in a popup, in an accordion or on the page
+* The discounted price shown in the cart totals
 
-* Desconto no preço exibido para pagamento à vista, em porcentagem ou valor fixo
-* O desconto aplicado aos totais do carrinho e da finalização da compra, com ou sem o frete
-* Opção por produto para não aplicar o desconto
+= Discounts =
 
-= Formas de pagamento =
+* A discount on the displayed price for paying upfront, as a percentage or a fixed amount
+* The discount applied to the cart and checkout totals, with or without shipping
+* A per-product option to leave the discount out
 
-* Blocos de Pix, boleto bancário, cartão de crédito e cartão de débito
-* Selos das principais bandeiras de cartão e intermediadores de pagamento
+= Payment methods =
 
-= No restante do site =
+* Blocks for Pix, bank slip (boleto), credit card and debit card
+* Badges for the major card brands and payment processors
 
-* Quinze shortcodes, um por elemento, que funcionam em qualquer construtor de páginas
-* Widgets do Elementor para o grupo de preços e a tabela de parcelas
-* Controles de estilo nos widgets de produto do Elementor Pro, do Woodmart e do XStore
-* Compatibilidade com Astra, Woodmart, XStore, Shoptimizer, Machic e Ricky
-* Funciona junto com Tiered Pricing Table, Dynamic Pricing & Discounts, Role Based Pricing for Woo e Rank Math
-* Respeita lojas que escondem os preços: com o Role Based Pricing for Woo escondendo o preço de quem não está logado, nenhum elemento do plugin devolve esse preço
-* Uma aba de Integrações nas configurações, em grade: um cartão por plugin integrado, dizendo se ele foi encontrado, com uma chave para ligar ou desligar a integração e um painel com o que você decide sobre ela
-* Um assistente de configuração que deixa uma loja nova exibindo parcelas em cerca de um minuto
-* Ajustes por produto, no painel do produto e na edição rápida
+= Everywhere else on the site =
 
-= Idiomas =
+* Fifteen shortcodes, one per element, which work in any page builder
+* Elementor widgets for the price group and the instalment table
+* Style controls inside the product widgets of Elementor Pro, Woodmart and XStore
+* Compatible with Astra, Woodmart, XStore, Shoptimizer, Machic and Ricky
+* Works alongside Tiered Pricing Table, Dynamic Pricing & Discounts, Role Based Pricing for Woo and Rank Math
+* Respects stores that hide prices: with Role Based Pricing for Woo hiding the price from visitors who are not logged in, no element of this plugin gives that price back
+* An Integrations tab in the settings, drawn as a grid: one card per integrated plugin, saying whether it was found, with a switch to turn the integration on or off and a panel for what you decide about it
+* A setup wizard that gets a new store showing instalments in about a minute
+* Per-product settings, in the product panel and in quick edit
 
-O plugin é escrito em português do Brasil e acompanha a tradução para o inglês. Os demais idiomas chegam pelo translate.wordpress.org.
+= Languages =
 
-= Créditos =
+The plugin ships in English and is translated into Brazilian Portuguese. Other languages come from translate.wordpress.org, where you are welcome to contribute one.
 
-Os ícones da loja usam o Font Awesome Free 6.7.2, da Fonticons, Inc. (https://fontawesome.com), incluído no plugin e carregado do seu próprio site, sem nenhuma requisição externa. Ícones sob CC BY 4.0, fontes sob SIL OFL 1.1 e código sob MIT — https://fontawesome.com/license/free
+= Credits =
+
+The storefront icons use Font Awesome Free 6.7.2 by Fonticons, Inc. (https://fontawesome.com), bundled with the plugin and served from your own site, with no external request. Icons under CC BY 4.0, fonts under SIL OFL 1.1 and code under MIT — https://fontawesome.com/license/free
 
 == External services ==
 
-Este plugin faz uma única requisição externa, e só quando você pede.
+This plugin makes a single external request, and only when you ask it to.
 
-O assistente de configuração oferece um teste grátis do complemento Pro. Se — e somente se — você preencher esse formulário e enviá-lo, seu nome, e-mail e telefone são enviados ao serviço de licenças da MeuMouse em https://cloud.meumouse.com para emitir a chave de teste, que depois é enviada para o seu e-mail. Nada é enviado antes de você enviar o formulário, e pular a etapa não envia nada.
-Termos: https://meumouse.com/termos-condicionais/ — Privacidade: https://meumouse.com/politica-de-privacidade/
+The setup wizard offers a free trial of the Pro add-on. If — and only if — you fill that form in and submit it, your name, email address and phone number are sent to MeuMouse's licensing service at https://cloud.meumouse.com to issue the trial key, which is then emailed to you. Nothing is sent before you submit the form, and skipping the step sends nothing at all.
+Terms: https://meumouse.com/termos-condicionais/ — Privacy: https://meumouse.com/politica-de-privacidade/
 
 == Installation ==
 
-1. Envie o plugin para `/wp-content/plugins/` ou instale-o em Plugins > Adicionar novo.
-2. Ative o plugin.
-3. O assistente de configuração abre automaticamente. Depois, as configurações ficam no menu Parcelas Customizadas > Configurações.
+1. Upload the plugin to `/wp-content/plugins/`, or install it from Plugins > Add New.
+2. Activate the plugin.
+3. The setup wizard opens on its own. After that, the settings live under the Custom Installments menu.
 
 == Frequently Asked Questions ==
 
-= Isso muda o preço que o cliente paga? =
+= Does this change the price the customer pays? =
 
-A exibição das parcelas, não. O desconto à vista, sim: ele é aplicado aos totais do carrinho e da finalização da compra, e é justamente essa a ideia.
+Displaying the instalments does not. The upfront discount does: it is applied to the cart and checkout totals, and that is the whole point of it.
 
-= Funciona com produtos variáveis? =
+= Does it work with variable products? =
 
-Sim. O parcelamento é calculado a partir do preço da variação selecionada.
+Yes. The instalment plan is calculated from the price of the selected variation.
 
-= O plugin está disponível em inglês? =
+= Is the plugin available in Portuguese? =
 
-Sim. Em um site configurado em inglês, o plugin aparece como "Custom Installments for WooCommerce", com todos os textos em inglês.
+Yes. On a site set to Brazilian Portuguese the plugin appears as "Parcelas Customizadas para WooCommerce", with every text in Portuguese.
+
+= Does it need a paid add-on? =
+
+No. The features listed above are free. Some further ones — campaigns, a choice of which shop pages the elements appear on, and the design panel for every element — are shown in the settings, visibly locked, and unlock with the Pro add-on. What an element ships with never gets locked away: a lapsed licence returns it to its default appearance rather than breaking it.
 
 == Screenshots ==
 
-1. O parcelamento e o preço com desconto para pagamento à vista, abaixo do preço do produto.
-2. A tabela completa de parcelas, exibida em um popup na página do produto.
-3. As formas de pagamento e as bandeiras de cartão que a loja aceita.
-4. A tela de configurações, com o parcelamento e os descontos.
-5. O painel de design de cada elemento, com pré-visualização.
-6. O assistente de configuração, que abre na ativação do plugin.
+1. The instalment plan and the discounted upfront price, under the product price.
+2. The full instalment table, shown in a popup on the product page.
+3. The payment methods and card brands the store accepts.
+4. The settings screen, with the instalments and the discounts.
+5. The design panel for each element, with a live preview.
+6. The setup wizard, which opens when the plugin is activated.
 
 == Changelog ==
 
 = 6.2.0 =
 
-* O plugin passa a ser distribuído e atualizado pelo WordPress.org. As atualizações chegam pelo painel, como em qualquer outro plugin do diretório.
-* O link "Verificar atualizações" sai da linha do plugin, em Plugins: quem procura atualizações agora é o próprio WordPress.
-* O serviço de distribuição da MeuMouse não é mais consultado. A única requisição externa que resta é o formulário de teste do complemento Pro, e somente quando você o envia.
+* The plugin is distributed and updated by WordPress.org. Updates arrive through your dashboard, like any other plugin from the directory.
+* The "Check for updates" link is gone from the plugin row under Plugins: WordPress itself now looks for updates.
+* MeuMouse's distribution service is no longer contacted. The only external request left is the Pro trial form, and only when you submit it.
+* The readme and the plugin name are now written in English, which is the directory's base language. The Portuguese ones come from translate.wordpress.org.
 
 = 6.1.1 =
 
-* Corrigido: em lojas com um meio de pagamento que consulta o carrinho para saber se está disponível, as requisições AJAX do painel podiam responder com erro 502 — a biblioteca de mídia não carregava, por exemplo. As configurações passam a listar os meios de pagamento ativos sem perguntar a disponibilidade de cada um.
+* Fixed: on stores with a payment method that reads the cart to decide whether it is available, the dashboard's AJAX requests could answer with an error 502 — the media library failing to load, for one. The settings now list the enabled payment methods without asking each one whether it is available.
 
 = 6.1.0 =
 
-* Escolha em quais páginas da loja o parcelamento e os descontos aparecem: página do produto, listagem, produtos relacionados, resultados de busca, carrinho, finalização de compra e as demais páginas. Disponível com o complemento Pro.
-* Enquanto o plugin não estiver listado no WordPress.org, as atualizações chegam pelo serviço de distribuição da MeuMouse. O plugin continua gratuito: não há licença, chave nem verificação de compra nessa consulta.
-* Novo link "Verificar atualizações" na linha do plugin, em Plugins. O WordPress só procura atualizações duas vezes por dia; agora você pode procurar na hora, e a resposta aparece ali mesmo.
-* A tela de plugins não consulta mais o api.wordpress.org a cada carregamento por causa da dependência declarada pelo complemento Pro.
+* Choose which shop pages the instalments and the discounts appear on: the product page, the shop loop, related products, search results, the cart, the checkout and everywhere else. Available with the Pro add-on.
+* Until the plugin is listed on WordPress.org, updates arrive through MeuMouse's distribution service. The plugin stays free: there is no licence, key or purchase check in that request.
+* A new "Check for updates" link on the plugin row, under Plugins. WordPress only looks twice a day; now you can look right away, and the answer appears there.
+* The plugins screen no longer asks api.wordpress.org on every load because of the dependency the Pro add-on declares.
 
 = 6.0.0 =
 
-* Reconstruído do zero como plugin gratuito. Continua a numeração do Parcelas Customizadas para WooCommerce 5.x.
-* Tela de configurações redesenhada, com o logo do plugin no cabeçalho.
-* Textos em português do Brasil, com a tradução para o inglês incluída.
-* Todas as opções da versão 5.5.9 de volta às configurações, incluindo a sanfona, as duas melhores parcelas, o shortcode e o widget das formas de pagamento, o estilo do botão de parcelas e o painel de design dos elementos.
-* Estilos próprios para o preço com desconto, pré-visualização dos ícones no painel de design e as unidades REM, EM, Pixel e % em todas as medidas.
+* Rebuilt from scratch as a free plugin. It continues the version numbering of Parcelas Customizadas para WooCommerce 5.x.
+* Redesigned settings screen, with the plugin's logo in the header.
+* Texts in Brazilian Portuguese, with the English translation included.
+* Every option from 5.5.9 back in the settings, including the accordion, the two best instalments, the shortcode and widget for the payment methods, the instalment button style and the design panel for the elements.
+* Styles of its own for the discounted price, an icon preview in the design panel, and the REM, EM, Pixel and % units on every measurement.
 
 == Upgrade Notice ==
 
 = 6.2.0 =
-As atualizações passam a vir do WordPress.org. Suas configurações não mudam e nada precisa ser
-reconfigurado.
+Updates now come from WordPress.org. Your settings do not change and nothing has to be set up again.
 
 = 6.0.0 =
-Substitui o plugin anterior "Parcelas Customizadas para WooCommerce". Suas configurações são importadas
-automaticamente e nada do plugin antigo é apagado. Desative o plugin antigo depois de conferir a
-sua loja.
+Replaces the earlier "Parcelas Customizadas para WooCommerce" plugin. Your settings are imported
+automatically and nothing from the old plugin is deleted. Deactivate the old plugin once you have
+checked your store.

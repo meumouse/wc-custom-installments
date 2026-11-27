@@ -200,6 +200,7 @@ class Hook_Aliases {
 	 * @return mixed
 	 */
 	public static function apply_filters( $hook, $value, ...$args ) {
+		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- This is the dispatcher; the name is the caller's prefixed, canonical one.
 		$value = apply_filters( $hook, $value, ...$args );
 
 		foreach ( self::legacy_names( $hook ) as $legacy ) {
@@ -220,6 +221,7 @@ class Hook_Aliases {
 	 * @return void
 	 */
 	public static function do_action( $hook, ...$args ) {
+		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- This is the dispatcher; the name is the caller's prefixed, canonical one.
 		do_action( $hook, ...$args );
 
 		foreach ( self::legacy_names( $hook ) as $legacy ) {

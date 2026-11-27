@@ -149,6 +149,7 @@ class Init {
 
 		foreach ( $constants as $key => $value ) {
 			if ( ! defined( $key ) ) {
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.VariableConstantNameFound -- Every name is a literal WC_CUSTOM_INSTALLMENTS_* key of the array above.
 				define( $key, $value );
 			}
 		}

@@ -13,12 +13,19 @@ file.
 ## 0. Rules that override preference
 
 1. **Code is written in English; what the store owner reads is written in Brazilian
-   Portuguese.** Identifiers, comments, docblocks, `translators:` notes, commit messages and
-   documentation are English. Every user-facing string — PHP and Vue alike, the plugin header and
-   `readme.txt` included — is authored in pt-BR inside `__()` / `wp.i18n.__`, and every other
-   language is a translation of it. English ships as a bundled en_US catalogue (see §8), because
-   translate.wordpress.org has no English (United States) locale to deliver it. A new string needs
-   its en_US entry in the same change.
+   Portuguese — except what WordPress.org reads, which is English.** Identifiers, comments,
+   docblocks, `translators:` notes, commit messages and documentation are English. Every
+   user-facing string, PHP and Vue alike, is authored in pt-BR inside `__()` / `wp.i18n.__`, and
+   every other language is a translation of it. English ships as a bundled en_US catalogue (see
+   §8), because translate.wordpress.org has no English (United States) locale to deliver it. A new
+   string needs its en_US entry in the same change.
+
+   **Three things are authored in English instead**: the plugin header's `Plugin Name` and
+   `Description`, and the whole of `readme.txt`. The directory takes English as its base language
+   and [requires the readme in it](https://make.wordpress.org/plugins/2025/07/28/requiring-the-readme-to-be-written-in-english/);
+   Plugin Check reports a readme in any other language as an error. Their Portuguese comes back the
+   other way round, from the partial `pt_BR` catalogue (§8) and later from language packs. Do not
+   "fix" them into pt-BR.
 2. **Some names cannot change.** See §5. A rename there silently destroys customer data or content.
 3. **The gate is one function.** Never add a second place that decides whether a paid feature runs.
 4. **Nothing contacts an external server without a person asking.** See §6.
@@ -51,21 +58,28 @@ on new code is the version about to ship.
 
 ### Name and slug
 
-The display name is **Parcelas Customizadas para WooCommerce**, the name the 5.x installed base
-already knows. Like every other string it is authored in pt-BR and translated: the bundled en_US
-catalogue turns it into *Custom Installments for WooCommerce*.
+The display name is **Custom Installments for WooCommerce**, authored in English because it is one
+of the three things the directory reads (§0.1). The bundled `pt_BR` catalogue turns it back into
+*Parcelas Customizadas para WooCommerce*, the name the 5.x installed base already knows, which is
+what a Brazilian store sees in its plugins list and in the admin header.
+
+The name has to end in one of the patterns the trademark check allows — **"for woocommerce", "with
+woocommerce", "using woocommerce" or "and woocommerce"** — and carry the term nowhere else. They are
+English and there is no Portuguese equivalent: "… para WooCommerce" is reported, which is what the
+display name used to be and why it changed in 6.2.0.
 
 The slug and text domain are `wc-custom-installments`, and they are not negotiable:
 
-- WordPress.org no longer accepts new slugs starting with `woo`; it requires `wc` instead.
+- WordPress.org no longer accepts new slugs starting with `woo`; it requires `wc` instead. `wc` is
+  itself on the restricted list, but allowed — Plugin Check's own list annotates it "it's allowed,
+  but shows a warning", so expect that warning and leave it.
 - The text domain of a WordPress.org plugin must equal its slug.
 - 5.x was never on WordPress.org, so there is no existing `woo-custom-installments` listing to
   inherit. It updated from MeuMouse's own server.
 - A display name must not start with a trademark, which rules out "WooCommerce …" and "WC …".
-  "… para WooCommerce" at the end is the accepted form.
 
 WordPress.org derives the slug from the display name on submission
-(`parcelas-customizadas-para-woocommerce`). Ask the reviewers for `wc-custom-installments` when
+(`custom-installments-for-woocommerce`). Ask the reviewers for `wc-custom-installments` when
 submitting.
 
 | | Free | Pro |
@@ -430,6 +444,11 @@ one `.po` per bundled locale; the build compiles each into `.mo`, `.l10n.php` an
 - **en_US ships in every package** (`BUNDLED_LOCALES` in `scripts/build.mjs`).
   translate.wordpress.org has no English (United States) locale, so no language pack would ever
   bring English; without the bundled catalogue an English-language store reads Portuguese.
+- **pt_BR ships too, and is deliberately partial.** It holds the two header strings authored in
+  English (§0.1) — the plugin name and description — translated back, and nothing else: for every
+  other string the msgid *is* the Portuguese, so gettext falling back to it is already right, and
+  listing all 928 would be a file that reads as untranslated and says nothing. A language pack
+  supersedes it once the listing has one. Do not run the sync or `translate-cli` over this file.
 - Every other locale comes from translate.wordpress.org. `--ship-locales` packs all the `.po` files
   there are, for installs outside the directory.
 - Adding a string: write it in pt-BR, run `npm run pot` in `languages/`, and add its English to
@@ -453,7 +472,11 @@ flag, a stuck CSS transition and a URL builder that threw on a relative base.
 - [ ] `npm run lint:ui` is clean: the UI is made of components (§7).
 - [ ] `npm run docs:check` is clean if you touched hooks or features.
 - [ ] New strings are pt-BR, go through `__()` / `wp.i18n.__`, the `.pot` was regenerated and the
-      en_US `.po` has their English.
+      en_US `.po` has their English. A string with a placeholder carries a `translators:` comment,
+      and more than one placeholder means numbered ones (`%1$s`), or Plugin Check reports it.
+- [ ] `readme.txt`, `Plugin Name` and `Description` are still English (§0.1), and still say what the
+      plugin now does.
+- [ ] Plugin Check is clean but for the known warnings, run with `.pcpignore` applied.
 - [ ] `@since` on new code is the version about to ship; `@version` updated where it exists.
 - [ ] `CHANGELOG.md` records what a store owner would notice.
 - [ ] Nothing in §5 was renamed.

@@ -30,7 +30,10 @@ if ( ! isset( $product ) ) {
 	 * @param object $product | Product object
 	 * @return object
 	 */
-	$product = Hook_Aliases::apply_filters( 'WC_Custom_Installments/Product/Set_Product', wc_get_product( get_the_ID() ) );
+	// Not prefixed on purpose: `$product` is the variable WooCommerce passes
+	// into a price template and the one a theme's own copy reads. Renaming it
+	// would break every override.
+	$product = Hook_Aliases::apply_filters( 'WC_Custom_Installments/Product/Set_Product', wc_get_product( get_the_ID() ) ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
 }
 
 // Nothing to price. Rendering an error here would put it on the storefront, so
@@ -55,11 +58,11 @@ Hook_Aliases::do_action( 'WC_Custom_Installments/Product/Before_Price', $product
  * @param object $product | Product object
  * @return string
  */
-$group_classes = Hook_Aliases::apply_filters( 'WC_Custom_Installments/Price/Group_Classes', '', $product );
+$wcci_group_classes = Hook_Aliases::apply_filters( 'WC_Custom_Installments/Price/Group_Classes', '', $product );
 
 ?>
 
-<p id="woo-custom-installments-product-price" class="woo-custom-installments-price-container <?php echo esc_attr( $group_classes ); ?> <?php echo esc_attr( apply_filters( 'woocommerce_product_price_class', 'price' ) ); ?>">
+<p id="woo-custom-installments-product-price" class="woo-custom-installments-price-container <?php echo esc_attr( $wcci_group_classes ); ?> <?php echo esc_attr( apply_filters( 'woocommerce_product_price_class', 'price' ) ); ?>">
 	<?php echo $product->get_price_html(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- WooCommerce builds and escapes this. ?>
 </p>
 

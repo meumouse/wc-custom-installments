@@ -765,9 +765,17 @@ class Components {
 			return '';
 		}
 
-		// Both placeholders have to be there, in that order, or sprintf would
-		// throw. A template missing one is shown as written.
-		$text = ( 1 === substr_count( $template, '%s' ) && 1 === substr_count( $template, '%d' ) )
+		// Both placeholders have to be there, and in one form or the other, or
+		// sprintf would throw. The default carries '%1$d' and '%2$s', so a
+		// translation can reorder them; a store that saved the earlier '%d' and
+		// '%s' keeps working. Mixing the two forms is what sprintf refuses, so
+		// a template missing a placeholder - or mixing them - is shown as
+		// written, which is also what a store owner wanting a fixed sentence
+		// gets.
+		$numbered = substr_count( $template, '%1$d' ) + substr_count( $template, '%2$s' );
+		$plain = substr_count( $template, '%d' ) + substr_count( $template, '%s' );
+
+		$text = ( 2 === $numbered && 0 === $plain ) || ( 2 === $plain && 0 === $numbered )
 			? sprintf( $template, $minimum, $amount )
 			: $template;
 

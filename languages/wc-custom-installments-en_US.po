@@ -73,7 +73,7 @@ msgstr "%dx interest-free"
 msgid "%s (%d)"
 msgstr "%s (%d)"
 
-#: admin/src/Campaigns/Repository.php:226
+#: admin/src/Campaigns/Repository.php:227
 #. translators: %s: campaign name
 msgid "%s (cópia)"
 msgstr "%s (copy)"
@@ -116,11 +116,11 @@ msgstr "The campaign ends before it starts."
 msgid "A campanha vale até o último segundo deste minuto."
 msgstr "The campaign runs until the last second of this minute."
 
-#: admin/src/Admin/Settings/Registry.php:906
+#: admin/src/Admin/Settings/Registry.php:915
 msgid "A cor do texto e da borda do botão é obtida a partir desta cor."
 msgstr "The button's text and border colour are taken from this colour."
 
-#: admin/src/Admin/Settings/Registry.php:1136
+#: admin/src/Admin/Settings/Registry.php:1145
 msgid "A listagem de produtos e a página do produto"
 msgstr "The shop loop and the product page"
 
@@ -199,7 +199,7 @@ msgid "A versão mínima exigida é 8.1."
 msgstr "The minimum required version is 8.1."
 
 #: admin/src/Admin/Default_Options.php:198
-#: admin/src/Admin/Default_Options.php:218
+#: admin/src/Admin/Default_Options.php:219
 msgid "À vista"
 msgstr "Cash price"
 
@@ -270,7 +270,7 @@ msgstr "Scheduled"
 msgid "Alinhamento do grupo de preços"
 msgstr "Price group alignment"
 
-#: admin/src/Admin/Settings/Registry.php:926
+#: admin/src/Admin/Settings/Registry.php:935
 msgid "Alinhamento do grupo de preços dentro dos cards de produto."
 msgstr "Alignment of the price group inside product cards."
 
@@ -286,7 +286,7 @@ msgstr "Before the discounted price"
 msgid "Antes do preço de um produto variável"
 msgstr "Before a variable product price"
 
-#: admin/src/Admin/Settings/Registry.php:849
+#: admin/src/Admin/Settings/Registry.php:853
 msgid "Antes do preço no boleto"
 msgstr "Before the bank slip price"
 
@@ -302,7 +302,7 @@ msgstr ""
 "Pressing the button sends these four fields to %s to issue your key. "
 "Nothing has been sent yet, and skipping this step sends nothing at all."
 
-#: admin/src/Admin/Settings/Registry.php:898
+#: admin/src/Admin/Settings/Registry.php:907
 msgid "Aparência"
 msgstr "Appearance"
 
@@ -365,7 +365,7 @@ msgstr ""
 "Store the discounted price in a meta field for shopping feed plugins to "
 "read."
 
-#: admin/src/Admin/Settings/Registry.php:920
+#: admin/src/Admin/Settings/Registry.php:929
 msgid "Arredondamento do botão"
 msgstr "Button corner radius"
 
@@ -417,7 +417,7 @@ msgstr "The rules used to build every installment shown on the storefront."
 msgid "As subcategorias entram junto."
 msgstr "Their subcategories are included."
 
-#: admin/src/Admin/Settings/Registry.php:1090
+#: admin/src/Admin/Settings/Registry.php:1099
 msgid ""
 "As versões e os limites do servidor que costumam explicar um problema. "
 "Informe-os ao pedir suporte."
@@ -517,7 +517,7 @@ msgstr "Automatically beside the price, or wherever you place the Elementor widg
 msgid "Automaticamente, ao lado do preço"
 msgstr "Automatically, beside the price"
 
-#: admin/src/Admin/Settings/Registry.php:1060
+#: admin/src/Admin/Settings/Registry.php:1069
 msgid "Avançado"
 msgstr "Advanced"
 
@@ -570,7 +570,7 @@ msgstr "Border"
 msgid "Borda da tabela"
 msgstr "Table border"
 
-#: admin/src/Admin/Settings/Registry.php:903
+#: admin/src/Admin/Settings/Registry.php:912
 msgid "Botão de parcelas"
 msgstr "Installments button"
 
@@ -741,11 +741,11 @@ msgstr "Mobile"
 msgid "Centralizado"
 msgstr "Centre"
 
-#: admin/src/Admin/Settings/Registry.php:930
+#: admin/src/Admin/Settings/Registry.php:939
 msgid "Centralizar o grupo de preços"
 msgstr "Centre the price group"
 
-#: admin/src/Admin/Settings/Registry.php:951
+#: admin/src/Admin/Settings/Registry.php:960
 msgid "Classe de ícone (Font Awesome)"
 msgstr "Icon class (Font Awesome)"
 
@@ -778,7 +778,7 @@ msgstr "Hex code"
 msgid "Com as subcategorias."
 msgstr "With their subcategories."
 
-#: admin/src/Admin/Settings/Registry.php:949
+#: admin/src/Admin/Settings/Registry.php:958
 msgid ""
 "Com classes do Font Awesome, o plugin carrega a biblioteca de ícones na "
 "loja. Com imagens, cada elemento usa o ícone enviado em \"Design dos "
@@ -837,7 +837,7 @@ msgstr ""
 "How it shows in the list, and which one wins when two apply to the same "
 "product."
 
-#: admin/src/Admin/Settings/Registry.php:899
+#: admin/src/Admin/Settings/Registry.php:908
 msgid "Como o plugin aparece dentro do seu tema."
 msgstr "How the plugin looks inside your theme."
 
@@ -849,7 +849,7 @@ msgstr ""
 "How prices behave when the customer picks a variation or changes the "
 "quantity."
 
-#: admin/src/Admin/Settings/Registry.php:944
+#: admin/src/Admin/Settings/Registry.php:953
 msgid "Como são exibidos os ícones ao lado de cada elemento."
 msgstr "How the icons beside each element are rendered."
 
@@ -861,9 +861,10 @@ msgstr "As a table on the page"
 msgid "Composta, aplicada a cada parcela além das sem juros."
 msgstr "Compounded, applied to every installment past the interest-free ones."
 
-#: admin/src/Admin/Default_Options.php:220
-msgid "Compre %d unidades e ganhe %s de desconto"
-msgstr "Buy %d units and get %s off"
+#: admin/src/Admin/Default_Options.php:222
+#. translators: %1$d is the minimum quantity, %2$s the discount, already formatted as a price or a percentage. The store owner may edit this text and reorder the placeholders.
+msgid "Compre %1$d unidades e ganhe %2$s de desconto"
+msgstr "Buy %1$d units and get %2$s off"
 
 #: app/src/components/fields/ElementDesignField.vue:63
 msgid "Computador"
@@ -962,7 +963,7 @@ msgstr "Advanced design controls"
 msgid "Cor de fundo"
 msgstr "Background colour"
 
-#: admin/src/Admin/Settings/Registry.php:906
+#: admin/src/Admin/Settings/Registry.php:915
 msgid "Cor do botão"
 msgstr "Button colour"
 
@@ -993,6 +994,12 @@ msgstr ""
 "Create a campaign to give a discount or change the installments of a "
 "category, a brand or a list of products, with a date to start and end."
 
+#: wc-custom-installments.php
+#: app/src/components/brand/BrandMark.vue:30
+#. Plugin Name of the plugin
+msgid "Custom Installments for WooCommerce"
+msgstr "Custom Installments for WooCommerce"
+
 #: app/src/pages/campaigns/components/CampaignEditor.vue:448
 #: app/src/pages/campaigns/components/CampaignEditor.vue:454
 msgid "Dar um desconto"
@@ -1002,7 +1009,7 @@ msgstr "Give a discount"
 msgid "De %s até %s"
 msgstr "From %s until %s"
 
-#: admin/src/Campaigns/Repository.php:107
+#: admin/src/Campaigns/Repository.php:108
 msgid "Dê um nome à campanha."
 msgstr "Give the campaign a name."
 
@@ -1019,7 +1026,7 @@ msgstr "Set an amount for each payment method your store accepts."
 msgid "Definir os juros de cada parcela"
 msgstr "Set the interest of each installment"
 
-#: admin/src/Admin/Settings/Registry.php:1071
+#: admin/src/Admin/Settings/Registry.php:1080
 msgid ""
 "Deixa de exibir os elementos do plugin na loja: grupo de preços, parcelas, "
 "formas de pagamento, shortcodes, widgets, estilos e scripts. Os valores "
@@ -1060,7 +1067,7 @@ msgstr "After the add-to-cart form"
 msgid "Depois do preço com desconto"
 msgstr "After the discounted price"
 
-#: admin/src/Admin/Settings/Registry.php:850
+#: admin/src/Admin/Settings/Registry.php:854
 msgid "Depois do preço no boleto"
 msgstr "After the bank slip price"
 
@@ -1165,7 +1172,7 @@ msgstr "Discounts per payment method"
 msgid "Descontos por quantidade"
 msgstr "Discounts per quantity"
 
-#: admin/src/Admin/Settings/Registry.php:960
+#: admin/src/Admin/Settings/Registry.php:969
 msgid "Design dos elementos"
 msgstr "Element design"
 
@@ -1186,7 +1193,7 @@ msgstr "Highlight how much the customer saves."
 msgid "Detalhes das parcelas"
 msgstr "Installment details"
 
-#: admin/src/Admin/Settings/Registry.php:1078
+#: admin/src/Admin/Settings/Registry.php:1087
 msgid "Diagnóstico e dados."
 msgstr "Diagnostics and data."
 
@@ -1229,7 +1236,8 @@ msgstr "E-mail"
 msgid "Economia no Pix"
 msgstr "Pix savings"
 
-#: admin/src/Admin/Default_Options.php:217
+#: admin/src/Admin/Default_Options.php:218
+#. translators: %s is the amount the shopper saves, already formatted as a price. The store owner may edit this text and move or remove the placeholder.
 msgid "Economize %s no Pix"
 msgstr "Save %s with Pix"
 
@@ -1264,7 +1272,7 @@ msgstr "Up to 3x $32.33 interest-free"
 msgid "Em branco, vale o da loja: %s."
 msgstr "Left blank, the store's applies: %s."
 
-#: admin/src/Admin/Settings/Registry.php:1139
+#: admin/src/Admin/Settings/Registry.php:1148
 msgid "Em nenhum lugar"
 msgstr "Nowhere"
 
@@ -1332,7 +1340,7 @@ msgstr ""
 "in, nothing this plugin shows hands that price back: no instalments, no "
 "discount, no payment methods, no shortcodes and nothing in the Store API."
 
-#: admin/src/Admin/Settings/Registry.php:952
+#: admin/src/Admin/Settings/Registry.php:961
 msgid "Enviar ícones (imagem)"
 msgstr "Upload icons (image)"
 
@@ -1409,7 +1417,7 @@ msgstr "That file was not exported by this plugin."
 msgid "Esse endereço de e-mail não parece correto."
 msgstr "That e-mail address does not look right."
 
-#: admin/src/Campaigns/Repository.php:111
+#: admin/src/Campaigns/Repository.php:112
 msgid "Esta campanha não existe mais."
 msgstr "This campaign no longer exists."
 
@@ -1433,7 +1441,7 @@ msgstr ""
 msgid "Este controle faz parte do complemento Pro."
 msgstr "This control comes with the Pro add-on."
 
-#: admin/src/Admin/Settings/Registry.php:1029
+#: admin/src/Admin/Settings/Registry.php:1038
 msgid ""
 "Este plugin não foi encontrado na loja. O que você escolher aqui fica "
 "guardado e passa a valer assim que ele for instalado e ativado."
@@ -1461,7 +1469,7 @@ msgstr ""
 msgid "Este widget precisa de um recurso que sua licença não cobre no momento."
 msgstr "This widget needs a feature your licence does not currently cover."
 
-#: admin/src/Admin/Settings/Registry.php:909
+#: admin/src/Admin/Settings/Registry.php:918
 msgid "Estilo do botão"
 msgstr "Button style"
 
@@ -1473,7 +1481,7 @@ msgstr "Installment table styles"
 msgid "Estilos do preço"
 msgstr "Price styles"
 
-#: admin/src/Admin/Settings/Registry.php:966
+#: admin/src/Admin/Settings/Registry.php:975
 msgid "Estilos dos elementos"
 msgstr "Element styles"
 
@@ -1498,15 +1506,6 @@ msgstr "Delete permanently?"
 #: app/src/components/fields/InstallmentFeesField.vue:113
 msgid "Exemplo: um produto de %s em %dx fica em %dx de %s, total de %s."
 msgstr "Example: a %s product in %dx comes to %dx of %s, %s in total."
-
-#: wc-custom-installments.php
-#. Description of the plugin
-msgid ""
-"Exiba parcelamentos, descontos e as formas de pagamento aceitas na sua loja "
-"WooCommerce."
-msgstr ""
-"Display installment plans, discounts and accepted payment methods on your "
-"WooCommerce store."
 
 #: app/src/pages/settings/SettingsPage.vue:226
 msgid "Exiba parcelamentos, descontos e formas de pagamento na sua loja."
@@ -1653,7 +1652,7 @@ msgstr "Checkout"
 msgid "Formas de pagamento"
 msgstr "Payment methods"
 
-#: admin/src/Admin/Settings/Registry.php:948
+#: admin/src/Admin/Settings/Registry.php:957
 msgid "Formato dos ícones"
 msgstr "Icon format"
 
@@ -1665,7 +1664,7 @@ msgstr "Custom hook"
 msgid "Gatilhos extras de variação"
 msgstr "Extra variation triggers"
 
-#: admin/src/Admin/Settings/Registry.php:914
+#: admin/src/Admin/Settings/Registry.php:923
 msgid "Grande"
 msgstr "Large"
 
@@ -1673,7 +1672,7 @@ msgstr "Large"
 msgid "Grupo de preços dentro dos widgets"
 msgstr "Price group inside widgets"
 
-#: admin/src/Admin/Settings/Registry.php:1065
+#: admin/src/Admin/Settings/Registry.php:1074
 msgid "Headless"
 msgstr "Headless"
 
@@ -1715,7 +1714,7 @@ msgstr ""
 msgid "Ícone"
 msgstr "Icon"
 
-#: admin/src/Admin/Settings/Registry.php:943
+#: admin/src/Admin/Settings/Registry.php:952
 msgid "Ícones"
 msgstr "Icons"
 
@@ -1735,7 +1734,7 @@ msgstr "Icon image"
 msgid "Importar configurações"
 msgstr "Import settings"
 
-#: admin/src/Admin/Settings/Registry.php:1095
+#: admin/src/Admin/Settings/Registry.php:1104
 msgid "Importar e exportar"
 msgstr "Import and export"
 
@@ -1795,7 +1794,7 @@ msgstr "Integration"
 msgid "Integração com %s"
 msgstr "Integration with %s"
 
-#: admin/src/Admin/Settings/Registry.php:1043
+#: admin/src/Admin/Settings/Registry.php:1052
 msgid "Integrações"
 msgstr "Integrations"
 
@@ -1873,7 +1872,7 @@ msgstr "Clear date"
 msgid "Limpar seleção"
 msgstr "Clear selection"
 
-#: admin/src/Admin/Settings/Registry.php:915
+#: admin/src/Admin/Settings/Registry.php:924
 msgid "Link"
 msgstr "Link"
 
@@ -1881,7 +1880,7 @@ msgstr "Link"
 msgid "Link de detalhes das parcelas"
 msgstr "Installment details link"
 
-#: admin/src/Admin/Settings/Registry.php:925
+#: admin/src/Admin/Settings/Registry.php:934
 #: admin/src/Frontend/Display_Locations.php:85
 msgid "Listagem de produtos"
 msgstr "Shop loop"
@@ -1902,7 +1901,7 @@ msgstr "Keeps the store's discount"
 msgid "Mantém o parcelamento da loja"
 msgstr "Keeps the store's installments"
 
-#: admin/src/Admin/Settings/Registry.php:1077
+#: admin/src/Admin/Settings/Registry.php:1086
 msgid "Manutenção"
 msgstr "Maintenance"
 
@@ -1918,7 +1917,7 @@ msgstr "Margin"
 msgid "Margem externa"
 msgstr "Margin"
 
-#: admin/src/Admin/Settings/Registry.php:919
+#: admin/src/Admin/Settings/Registry.php:928
 msgid "Margem inferior do popup ou da sanfona"
 msgstr "Bottom margin of the popup or accordion"
 
@@ -1926,7 +1925,7 @@ msgstr "Bottom margin of the popup or accordion"
 msgid "Margem interna"
 msgstr "Padding"
 
-#: admin/src/Admin/Settings/Registry.php:918
+#: admin/src/Admin/Settings/Registry.php:927
 msgid "Margem superior do popup ou da sanfona"
 msgstr "Top margin of the popup or accordion"
 
@@ -1948,7 +1947,7 @@ msgstr "Best installment"
 msgid "Melhores parcelas"
 msgstr "Best installments"
 
-#: admin/src/Admin/Settings/Registry.php:853
+#: admin/src/Admin/Settings/Registry.php:857
 msgid "Mensagem de desconto por quantidade"
 msgstr "Quantity discount message"
 
@@ -1981,7 +1980,7 @@ msgstr "Installment templates"
 msgid "Modelos de texto de parcelas personalizados"
 msgstr "Custom installment text templates"
 
-#: admin/src/Admin/Settings/Registry.php:1082
+#: admin/src/Admin/Settings/Registry.php:1091
 msgid "Modo de depuração"
 msgstr "Debug mode"
 
@@ -1989,11 +1988,11 @@ msgstr "Debug mode"
 msgid "Modo de depuração do WordPress"
 msgstr "WordPress debug mode"
 
-#: admin/src/Admin/Settings/Registry.php:1070
+#: admin/src/Admin/Settings/Registry.php:1079
 msgid "Modo headless"
 msgstr "Headless mode"
 
-#: admin/src/Admin/Settings/Registry.php:1061
+#: admin/src/Admin/Settings/Registry.php:1070
 msgid "Modo headless, manutenção e dados."
 msgstr "Headless mode, maintenance and data."
 
@@ -2150,7 +2149,7 @@ msgstr "The system status could not be read."
 msgid "Não foi possível restaurar as configurações."
 msgstr "Could not restore the settings."
 
-#: admin/src/Campaigns/Repository.php:139
+#: admin/src/Campaigns/Repository.php:140
 msgid "Não foi possível salvar a campanha. Tente novamente."
 msgstr "The campaign could not be saved. Please try again."
 
@@ -2219,7 +2218,7 @@ msgstr "No payment method is registered in WooCommerce."
 msgid "Nenhuma forma de pagamento está ativa no WooCommerce ainda."
 msgstr "No payment gateway is enabled in WooCommerce yet."
 
-#: admin/src/Admin/Default_Options.php:219
+#: admin/src/Admin/Default_Options.php:220
 msgid "no boleto bancário"
 msgstr "with a bank slip"
 
@@ -2247,7 +2246,7 @@ msgstr "First name"
 msgid "Nome da bandeira"
 msgstr "Brand name"
 
-#: admin/src/Admin/Settings/Registry.php:913
+#: admin/src/Admin/Settings/Registry.php:922
 msgid "Normal"
 msgstr "Normal"
 
@@ -2274,7 +2273,7 @@ msgstr "New campaign"
 msgid "O bloco de formas de pagamento aceitas exibido na página do produto."
 msgstr "The block of accepted payment methods shown on the product page."
 
-#: admin/src/Admin/Settings/Registry.php:904
+#: admin/src/Admin/Settings/Registry.php:913
 msgid ""
 "O botão que abre o popup ou a sanfona de parcelas e o espaçamento em volta "
 "dele."
@@ -2310,7 +2309,7 @@ msgstr ""
 "The Custom Installments for WooCommerce admin bundle is missing. Run \"npm "
 "run build\" in the app directory."
 
-#: admin/src/Core/Init.php:428
+#: admin/src/Core/Init.php:429
 #. translators: %s: required WooCommerce version
 msgid ""
 "O Parcelas Customizadas para WooCommerce requer o WooCommerce %s ou "
@@ -2319,7 +2318,7 @@ msgstr ""
 "Custom Installments for WooCommerce requires WooCommerce %s or higher to be "
 "installed and active."
 
-#: admin/src/Core/Init.php:407
+#: admin/src/Core/Init.php:408
 #. translators: 1: required PHP version, 2: current PHP version
 msgid ""
 "O Parcelas Customizadas para WooCommerce requer PHP %1$s ou superior. Este "
@@ -2348,7 +2347,7 @@ msgstr ""
 msgid "O que este plugin exibe na sua loja e o que ele precisa de você."
 msgstr "What this plugin puts on your storefront, and what it needs from you."
 
-#: admin/src/Admin/Settings/Registry.php:1044
+#: admin/src/Admin/Settings/Registry.php:1053
 msgid ""
 "O que o plugin faz ao lado de cada plugin que você já usa. As opções "
 "continuam aqui mesmo quando o outro plugin está desativado, para que nada "
@@ -2505,7 +2504,7 @@ msgstr ""
 msgid "Os juros da loja"
 msgstr "The store's interest"
 
-#: admin/src/Admin/Settings/Registry.php:936
+#: admin/src/Admin/Settings/Registry.php:945
 msgid ""
 "Os seletores aos quais a regra de centralização é aplicada. Altere apenas "
 "se o seu tema precisar."
@@ -2559,7 +2558,7 @@ msgstr ""
 "percentage of the price, or both. The fixed amount is added once to the "
 "total. An empty row is offered interest-free."
 
-#: admin/src/Admin/Settings/Registry.php:1066
+#: admin/src/Admin/Settings/Registry.php:1075
 msgid ""
 "Para lojas com um frontend próprio, que leem os preços pela Store API do "
 "WooCommerce."
@@ -2599,12 +2598,6 @@ msgstr "Installments"
 msgid "Parcelas Customizadas"
 msgstr "Custom Installments"
 
-#: wc-custom-installments.php
-#: app/src/components/brand/BrandMark.vue:30
-#. Plugin Name of the plugin
-msgid "Parcelas Customizadas para WooCommerce"
-msgstr "Custom Installments for WooCommerce"
-
 #: admin/src/Admin/Settings/Registry.php:210
 msgid "Parcelas menores que este valor não são oferecidas."
 msgstr "Installments smaller than this are not offered."
@@ -2619,7 +2612,7 @@ msgstr "Installments without interest"
 msgid "Parcelas:"
 msgstr "Installments:"
 
-#: admin/src/Admin/Settings/Registry.php:912
+#: admin/src/Admin/Settings/Registry.php:921
 msgid "Pequeno"
 msgstr "Small"
 
@@ -2663,7 +2656,7 @@ msgid "Por padrão, a variação usa o desconto definido no produto."
 msgstr "By default, the variation uses the discount set on the product."
 
 #: admin/src/Admin/Product_Settings.php:307
-#: admin/src/Admin/Settings/Registry.php:1191
+#: admin/src/Admin/Settings/Registry.php:1200
 msgid "Porcentagem"
 msgstr "Percentage"
 
@@ -2923,7 +2916,7 @@ msgstr ""
 msgid "Reescrever o preço exibido"
 msgstr "Rewrite the displayed price"
 
-#: admin/src/Admin/Settings/Registry.php:1083
+#: admin/src/Admin/Settings/Registry.php:1092
 msgid "Registra detalhes adicionais em WooCommerce > Status > Logs."
 msgstr "Log additional detail to WooCommerce > Status > Logs."
 
@@ -2951,7 +2944,7 @@ msgstr "Remove the %s brand"
 msgid "Remover ícone"
 msgstr "Remove icon"
 
-#: admin/src/Admin/Settings/Registry.php:967
+#: admin/src/Admin/Settings/Registry.php:976
 msgid ""
 "Reordene os elementos com as setas e clique em \"Editar\" para estilizar "
 "cada um."
@@ -3062,7 +3055,7 @@ msgstr "Select all"
 msgid "Selecione uma opção"
 msgstr "Select an option"
 
-#: admin/src/Admin/Settings/Registry.php:935
+#: admin/src/Admin/Settings/Registry.php:944
 msgid "Seletores CSS"
 msgstr "CSS selectors"
 
@@ -3139,6 +3132,15 @@ msgstr "Shortcode"
 msgid "Shortcode:"
 msgstr "Shortcode:"
 
+#: wc-custom-installments.php
+#. Description of the plugin
+msgid ""
+"Show installment plans, discounts and the payment methods you accept on "
+"your WooCommerce store."
+msgstr ""
+"Show installment plans, discounts and the payment methods you accept on "
+"your WooCommerce store."
+
 #: admin/src/Admin/Product_Settings.php:1029
 #: admin/src/Rest/Settings_Bootstrap.php:95
 msgid "Sim"
@@ -3172,11 +3174,11 @@ msgstr "Overlaps with other campaigns"
 msgid "Solicitando…"
 msgstr "Requesting…"
 
-#: admin/src/Admin/Settings/Registry.php:1138
+#: admin/src/Admin/Settings/Registry.php:1147
 msgid "Somente a listagem de produtos"
 msgstr "The shop loop only"
 
-#: admin/src/Admin/Settings/Registry.php:1137
+#: admin/src/Admin/Settings/Registry.php:1146
 msgid "Somente a página do produto"
 msgstr "The product page only"
 
@@ -3189,7 +3191,7 @@ msgstr "Only where I place the widget"
 msgid "Somente para esta forma de pagamento"
 msgstr "Only for this payment method"
 
-#: admin/src/Admin/Settings/Registry.php:1089
+#: admin/src/Admin/Settings/Registry.php:1098
 msgid "Status do sistema"
 msgstr "System status"
 
@@ -3384,7 +3386,7 @@ msgstr "Typography"
 msgid "Tipografia da tabela"
 msgstr "Table typography"
 
-#: admin/src/Admin/Settings/Registry.php:961
+#: admin/src/Admin/Settings/Registry.php:970
 msgid ""
 "Tipografia, espaçamento, cores e ícone de cada elemento do grupo de preços, "
 "para computador e celular."
@@ -3460,7 +3462,7 @@ msgstr "Total %s"
 msgid "Transferências:"
 msgstr "Transfers:"
 
-#: admin/src/Admin/Settings/Registry.php:1096
+#: admin/src/Admin/Settings/Registry.php:1105
 msgid "Transfira esta configuração para outra loja ou restaure os padrões."
 msgstr "Move this configuration to another store, or restore the defaults."
 
@@ -3564,15 +3566,17 @@ msgstr "Use this image"
 msgid "Usar este ícone"
 msgstr "Use this icon"
 
-#: admin/src/Admin/Settings/Registry.php:854
-msgid "Use %d para a quantidade e %s para o desconto."
-msgstr "Use %d for the quantity and %s for the discount."
+#: admin/src/Admin/Settings/Registry.php:860
+#. translators: %1$s and %2$s are the literal placeholders the store types into the field, "%1$d" and "%2$s" themselves.
+msgid "Use %1$s para a quantidade e %2$s para o desconto."
+msgstr "Use %1$s for the quantity and %2$s for the discount."
 
-#: admin/src/Admin/Settings/Registry.php:846
+#: admin/src/Admin/Settings/Registry.php:848
+#. translators: %s is the literal placeholder the store types into the field, "%s" itself.
 msgid "Use %s onde o valor economizado deve aparecer."
 msgstr "Use %s where the saved amount should appear."
 
-#: admin/src/Admin/Settings/Registry.php:931
+#: admin/src/Admin/Settings/Registry.php:940
 msgid "Útil para temas cujos cards de produto são centralizados."
 msgstr "Useful for themes whose product cards are centre-aligned."
 
@@ -3591,7 +3595,7 @@ msgid "Valor do desconto por quantidade"
 msgstr "Quantity discount amount"
 
 #: admin/src/Admin/Product_Settings.php:308
-#: admin/src/Admin/Settings/Registry.php:1192
+#: admin/src/Admin/Settings/Registry.php:1201
 msgid "Valor fixo"
 msgstr "Fixed amount"
 

@@ -1,0 +1,39 @@
+#  Brazilian Portuguese.
+#
+#  Deliberately partial, and the only catalogue that is. The plugin's strings
+#  are authored in Brazilian Portuguese (AGENTS.md section 0.1), so for every
+#  one of them gettext falling back to the msgid is already the right answer -
+#  listing all 928 here would mean a file that reads as untranslated and says
+#  nothing.
+#
+#  The two below are the exception: WordPress.org reads the plugin name and
+#  description straight from the header, in English, as its base language. They
+#  are therefore the only strings authored in English, and the only ones a
+#  Brazilian store needs translated back.
+#
+#  A language pack from translate.wordpress.org supersedes this file once the
+#  listing has one; until then, this is what keeps a Brazilian store from
+#  reading an English name in its plugins list.
+msgid ""
+msgstr ""
+"Project-Id-Version: wc-custom-installments\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"x-domain: wc-custom-installments\n"
+"Language: pt_BR\n"
+
+#: wc-custom-installments.php
+#: app/src/components/brand/BrandMark.vue:30
+#. Plugin Name of the plugin
+msgid "Custom Installments for WooCommerce"
+msgstr "Parcelas Customizadas para WooCommerce"
+
+#: wc-custom-installments.php
+#. Description of the plugin
+msgid ""
+"Show installment plans, discounts and the payment methods you accept on "
+"your WooCommerce store."
+msgstr ""
+"Exiba parcelamentos, descontos e as formas de pagamento aceitas na sua loja "
+"WooCommerce."

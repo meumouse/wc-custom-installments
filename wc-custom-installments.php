@@ -1,8 +1,8 @@
 <?php
 
 /**
- * Plugin Name: 			Parcelas Customizadas para WooCommerce
- * Description: 			Exiba parcelamentos, descontos e as formas de pagamento aceitas na sua loja WooCommerce.
+ * Plugin Name: 			Custom Installments for WooCommerce
+ * Description: 			Show installment plans, discounts and the payment methods you accept on your WooCommerce store.
  * Plugin URI: 				https://meumouse.com/plugins/parcelas-customizadas-para-woocommerce/?utm_source=wordpress&utm_medium=plugins_list&utm_campaign=parcelas_customizadas
  * Author: 					MeuMouse.com
  * Author URI: 				https://meumouse.com/?utm_source=wordpress&utm_medium=plugins_list&utm_campaign=parcelas_customizadas
@@ -12,7 +12,6 @@
  * Requires Plugins: 		woocommerce
  * WC requires at least: 	8.0
  * WC tested up to: 		11.2
- * Tested up to: 			7.1
  * Text Domain: 			wc-custom-installments
  * Domain Path: 			/languages
  * License: 				GPLv2 or later

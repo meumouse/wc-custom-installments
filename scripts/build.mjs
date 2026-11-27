@@ -47,12 +47,20 @@ const slug = 'wc-custom-installments';
 // root (see .env.example); the child processes inherit them from here.
 loadEnv(root);
 
-// Locales the package carries by default. The strings are written in Brazilian
-// Portuguese, and translate.wordpress.org has no English (United States) locale
-// to translate them into, so en_US would never arrive as a language pack: without
-// the bundled catalogue an English-language store would read the plugin — its
-// name included — in Portuguese. Every other locale comes from language packs.
-const BUNDLED_LOCALES = ['en_US'];
+// Locales the package carries by default. Every other one comes from language
+// packs, and both of these are here because a pack would never deliver them.
+//
+// en_US: the strings are written in Brazilian Portuguese, and
+// translate.wordpress.org has no English (United States) locale to translate
+// them into, so without the bundled catalogue an English-language store would
+// read the plugin in Portuguese.
+//
+// pt_BR: the plugin name and description are the exception to that — the
+// directory reads them from the header as its base language, so they are
+// authored in English. The pt_BR catalogue holds only those two, translated
+// back, so a Brazilian store does not read an English name in its plugins list
+// before a language pack exists. A pack supersedes it once there is one.
+const BUNDLED_LOCALES = ['en_US', 'pt_BR'];
 
 const releaseDir = path.join(root, 'release');
 const stagingDir = path.join(releaseDir, slug);

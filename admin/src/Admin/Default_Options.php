@@ -214,10 +214,12 @@ class Default_Options {
 			'text_display_installments_payment_forms' => __( '{{ parcelas }}x de {{ valor }} {{ juros }}', 'wc-custom-installments' ),
 			'text_display_installments_loop' => __( 'Em até {{ parcelas }}x de {{ valor }} {{ juros }}', 'wc-custom-installments' ),
 			'text_display_installments_single_product' => __( 'Em até {{ parcelas }}x de {{ valor }} {{ juros }}', 'wc-custom-installments' ),
+			/* translators: %s is the amount the shopper saves, already formatted as a price. The store owner may edit this text and move or remove the placeholder. */
 			'text_economy_pix_badge' => __( 'Economize %s no Pix', 'wc-custom-installments' ),
 			'text_before_discount_ticket' => __( 'À vista', 'wc-custom-installments' ),
 			'text_after_discount_ticket' => __( 'no boleto bancário', 'wc-custom-installments' ),
-			'text_discount_per_quantity_message' => __( 'Compre %d unidades e ganhe %s de desconto', 'wc-custom-installments' ),
+			/* translators: %1$d is the minimum quantity, %2$s the discount, already formatted as a price or a percentage. The store owner may edit this text and reorder the placeholders. */
+			'text_discount_per_quantity_message' => __( 'Compre %1$d unidades e ganhe %2$s de desconto', 'wc-custom-installments' ),
 		);
 	}
 
